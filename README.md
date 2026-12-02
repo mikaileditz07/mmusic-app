@@ -61,6 +61,7 @@ A sleek, dark-themed Android entertainment hub built for music lovers, Bengali a
 
 Built independently by **Mikail** (**MIKAIL EDITZ** • `@mikail_editz07`).
 
+* **Contact:** *mikailjamader786@gmail.com*
 * **Motto:** *A Editor Never Give Up*
 * **Feedback & Bugs:** Open an [Issue](https://github.com/mikaileditz07/mmusic-app/issues) or star the repository if you like the project.
 
