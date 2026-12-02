@@ -19,25 +19,25 @@ A sleek, dark-themed Android entertainment hub built for music lovers, Bengali a
 
 ---
 
-## Overview
+## 💫Overview
 
 **M MUSIC** brings together music playback, Bengali horror and thriller audio stories, live match score tracking, and anime discovery inside a single dark-mode Android app. Designed around clean cards, smooth transitions, and fast everyday access without clutter.
 
 ---
 
-## Highlights
+## 🎊Highlights
 
 | Feature | What it offers |
 | :--- | :--- |
-| **Music & Audio Hub** | Smooth track playback, playlists, and quick discovery in a dark UI |
-| **Audio Dramas & Podcasts** | Dedicated space for suspense, horror, and story listening sessions |
-| **Anime Hub** | Curated carousels, smart search, watchlists, and episode browsing |
-| **Custom Video Player** | Inline and fullscreen playback with speed, aspect ratio, and gesture controls |
-| **Direct APK Releases** | Easy version updates and changelogs published directly on GitHub Releases |
+| 🎗️**Music & Audio Hub** | Smooth track playback, playlists, and quick discovery in a dark UI |
+| 💽**Audio Dramas & Podcasts** | Dedicated space for suspense, horror, and story listening sessions |
+| 🗿**Anime Hub** | Curated carousels, smart search, watchlists, and episode browsing |
+| 👌🏻**Custom Video Player** | Inline and fullscreen playback with speed, aspect ratio, and gesture controls |
+| 📂**Direct APK Releases** | Easy version updates and changelogs published directly on GitHub Releases |
 
 ---
 
-## Install M MUSIC
+## 📲⬇️Install M MUSIC
 
 1. Open the **[Releases](https://github.com/mikaileditz07/mmusic-app/releases)** page of this repository.
 2. Download the latest `.apk` file under **Assets**.
@@ -48,7 +48,7 @@ A sleek, dark-themed Android entertainment hub built for music lovers, Bengali a
 
 ---
 
-## Tech Stack
+## 💻Tech Stack
 
 * **Language:** Kotlin
 * **UI Framework:** Jetpack Compose & Material 3
@@ -57,7 +57,7 @@ A sleek, dark-themed Android entertainment hub built for music lovers, Bengali a
 
 ---
 
-## Creator & Support
+## 🙋🏻Creator & Support
 
 Built independently by **Mikail** (**MIKAIL EDITZ** • `@mikail_editz07`).
 
