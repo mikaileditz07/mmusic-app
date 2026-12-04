@@ -10,6 +10,7 @@ A sleek, dark-themed Android entertainment hub built for music lovers, Bengali a
 [![Language](https://img.shields.io/badge/Language-Kotlin-FF2A5F?style=for-the-badge)](https://kotlinlang.org)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-7F52FF?style=for-the-badge)](https://developer.android.com/compose)
 [![Status](https://img.shields.io/badge/Releases-Active-FF6B9D?style=for-the-badge)](https://github.com/mikaileditz07/mmusic-app/releases)
+[![Ad Free](https://img.shields.io/badge/Experience-Ad--Free-10B981?style=for-the-badge)](#-highlights)
 
 **[Get Latest APK](https://github.com/mikaileditz07/mmusic-app/releases)** • **[Report an Issue](https://github.com/mikaileditz07/mmusic-app/issues)**
 
